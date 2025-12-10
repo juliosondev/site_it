@@ -1,0 +1,25 @@
+@charset "UTF-8";
+
+.globo-container {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 800px;
+}
+
+.globo {
+  width: 100%;
+  transform-style: preserve-3d;
+  animation: girar 6s linear infinite;
+}
+
+@keyframes girar {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
